@@ -1,1 +1,1 @@
-# Statistics-for-Data-Science-And-Machine-Learning
+# Statistics for Data Science and Machine Learning
